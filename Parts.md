@@ -6,12 +6,7 @@ Next i will setup a background(a road) and the players character(Some type of an
 * var playerSize
 * var playerXpos
 * var playerYpos
-
-
-
-and the functions
-* function startPos
-* 
+I will need to add a function startPos so the character starts at the bottom of the screen.
 
 Next I will get the character to move in all 4 directions. I will do this by using the variables 
 * var playerXspeed
