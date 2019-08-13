@@ -6,6 +6,9 @@ Next i will setup a background(a road) and the players character(Some type of an
 * var playerSize
 * var playerXpos
 * var playerYpos
+
+
+
 and the functions
 * function startPos
 * 
