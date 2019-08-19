@@ -9,3 +9,5 @@
 * var gameStarting
 * const LEFT_KEY
 * const RIGHT_KEY
+* const UP_KEY
+* const DOWN_KEY
