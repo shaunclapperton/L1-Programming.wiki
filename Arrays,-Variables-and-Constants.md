@@ -1,11 +1,11 @@
-var playerXpos
-var PlayerYpos
-var playerSize
-var playerXspeed
-var playerYspeed
-var bricks
-var leftKeyPressed
-var rightKeyPressed
-var gameStarting
-const LEFT_KEY
-const RIGHT_KEY
+* var playerXpos
+* var PlayerYpos
+* var playerSize
+* var playerXspeed
+* var playerYspeed
+* var bricks
+* var leftKeyPressed
+* var rightKeyPressed
+* var gameStarting
+* const LEFT_KEY
+* const RIGHT_KEY
