@@ -6,3 +6,8 @@
 * At hard difficulty the car will have between 9-15 Xspeed
 * Not only will the quicker cars make it more difficult but the larger difference between Xspeeds creates more  
 unpredictability for the player to have to deal with which also adds to the difficulty.
+
+
+* If easy difficulty is selected the user will get 5 lives
+* If medium difficulty is selected the user will get 3 lives
+* if hard difficulty is selected the user will only get one life
