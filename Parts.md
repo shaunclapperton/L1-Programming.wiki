@@ -21,5 +21,6 @@ This will effect the Xspeed of the cars.
 
 
 When the player reaches the top of the screen without getting hit they pass the level.
+The levels will be displayed on screen.
 
 
