@@ -11,7 +11,7 @@
 **Addressing 2 relevant implications**
 * Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested the stage of the game to ensure all bugs were fixed by the time the game was completed.
 
-*End User Considerations= I made sure that the program was easy to play. This made it easy for the user to get into the game and understand the goal that the user had. Which was to simply cross the road. I gave the player space to move so they could figure out how to move.
+* End User Considerations= I made sure that the program was easy to play. This made it easy for the user to get into the game and understand the goal that the user had. Which was to simply cross the road. I gave the player space to move so they could figure out how to move.
 
 **discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome**
 
