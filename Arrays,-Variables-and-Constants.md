@@ -1,16 +1,34 @@
-**Variables**
-* var playerXpos
-* var PlayerYpos
-* var playerSize
-* var playerXspeed
-* var playerYspeed
-* var bricks
-* var leftKeyPressed
-* var rightKeyPressed
-* var upKeyPressed
-* var downKeyPressed
-* var gameStarting
-* const LEFT_KEY
-* const RIGHT_KEY
-* const UP_KEY
-* const DOWN_KEY
+**Variables and constants **
+* var canvas, canvasContext;
+* var name = '';
+* var difficulty = '';
+* var maxSpeed = 0;
+* var minSpeed = 0;
+* var imgAssets;
+* var frogXpos = 0;
+* var frogYpos = 0;
+* var frogXspeed = 5;
+* var frogYspeed = 5;
+* const FROG_SIZE = 40;
+* var carXpos = 0;
+* var carYpos = 0;
+* var carXspeed = 5;
+* var carYspeed = 5;
+* const CAR_SIZE = 60;
+* var carStart = true;
+* var lives = 5;
+* var level = 1;
+* const UP_ARROW_KEY = 38;
+* const DOWN_ARROW_KEY = 40;
+* const LEFT_ARROW_KEY = 37;
+* const RIGHT_ARROW_KEY = 39;
+* var upArrowKeyPressed = false;
+* var downArrowKeyPressed = false;
+* var rightArrowKeyPressed = false;
+* var leftArrowKeyPressed = false;
+* var starting = true;
+* var gameRun = true;
+* var cars = [];
+* var carTotal = 8;
+* var img = new Image();
+* var singleLoadImg = true;
