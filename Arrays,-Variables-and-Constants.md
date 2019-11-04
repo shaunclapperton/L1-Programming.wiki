@@ -1,4 +1,4 @@
-**Variables and constants **
+**Variables and Constants**
 * var canvas, canvasContext;
 * var name = '';
 * var difficulty = '';
